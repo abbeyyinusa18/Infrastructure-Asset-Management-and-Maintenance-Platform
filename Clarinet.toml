@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/power-grid-management.clar'
 clarity_version = 2
 epoch = 2.5
+
+[contracts.water-pipe-detection]
+path = 'contracts/water-pipe-detection.clar'
+clarity_version = 2
+epoch = 2.5
 [repl.analysis]
 passes = ['check_checker']
 
